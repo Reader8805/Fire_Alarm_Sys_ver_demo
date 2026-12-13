@@ -1,0 +1,7 @@
+/* Copy to thingsboard_local.h and fill in your own values. The local file is ignored by Git. */
+#ifndef APP_MQTT_HOST
+#define APP_MQTT_HOST "mqtt.thingsboard.cloud"
+#endif
+#ifndef APP_MQTT_TOKEN
+#define APP_MQTT_TOKEN ""
+#endif

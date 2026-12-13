@@ -1,0 +1,6 @@
+/build/
+/tmp/pre_modular_firmware/
+/Debug/
+/Release/
+/tmp/
+/Core/Inc/thingsboard_local.h
